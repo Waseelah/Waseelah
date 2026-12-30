@@ -24,9 +24,15 @@ A personal finance tracker with security designed in from the start: hashed pass
 
 `React` `Node.js` `Express` `PostgreSQL` `GitHub Actions`
 
+**[Remit](https://github.com/Waseelah/remit-money-transfer)** · Web app
+
+A money-transfer app for sending money across Africa. People sign up and log in with Firebase, and each gets a dashboard only they can open to send, receive and convert money. Every user's transaction history is stored in Cloud Firestore, with security rules that stop anyone reading another user's data. It records transfers; no real money moves yet.
+
+`React` `Tailwind CSS` `Firebase Auth` `Cloud Firestore`
+
 ## Tools I use
 
-JavaScript, React, Node.js, Express, PostgreSQL, Python, Docker, Firebase, Git
+JavaScript, React, Tailwind CSS, Node.js, Express, PostgreSQL, Python, Docker, Firebase, Git
 
 ## Contact
 
